@@ -1,0 +1,1998 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no, viewport-fit=cover" />
+  <title>Instagram Wrapped 2026</title>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/jszip/3.10.1/jszip.min.js"></script>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=Archivo+Black&family=Plus+Jakarta+Sans:wght@500;600;700;800&display=swap" rel="stylesheet">
+  <style>
+    :root {
+      --bg: #121211;
+      --surface: #1E1E1C;
+      --cream: #F5F2EB;
+      --muted: #B8B5AD;
+      --pink: #FF1E6E;
+      --orange: #F4512C;
+      --yellow: #F5CE3E;
+      --green: #22C55E;
+      --blue: #2563EB;
+      --purple: #8B5CF6;
+      --teal: #10B981;
+      --ink: #111110;
+      --ios-font: -apple-system, BlinkMacSystemFont, "SF Pro Text", "Plus Jakarta Sans", sans-serif;
+      --ios-display: "SF Pro Display", -apple-system, BlinkMacSystemFont, "Archivo Black", "Plus Jakarta Sans", sans-serif;
+      --emoji-font: "Apple Color Emoji", "Segoe UI Emoji", "Noto Color Emoji", sans-serif;
+      --spring: cubic-bezier(0.32, 0.72, 0, 1);
+    }
+
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+      -webkit-tap-highlight-color: transparent;
+    }
+
+    html, body {
+      max-width: 100%;
+      overflow-x: hidden;
+      background: var(--bg);
+      color: var(--cream);
+      font-family: var(--ios-font);
+      line-height: 1.45;
+      -webkit-font-smoothing: antialiased;
+    }
+
+    .emoji {
+      font-family: var(--emoji-font);
+      font-style: normal;
+      display: inline-block;
+      line-height: 1;
+    }
+
+    /* ==================== LANDING PAGE ==================== */
+    .page-wrap {
+      width: 100%;
+      max-width: 480px;
+      margin: 0 auto;
+      padding: max(20px, env(safe-area-inset-top)) 20px 60px;
+    }
+
+    .brand-header {
+      display: flex;
+      align-items: center;
+      gap: 12px;
+      margin-bottom: 24px;
+    }
+    .ziom-logo {
+      position: relative;
+      width: 40px;
+      height: 40px;
+      border-radius: 13px;
+      background: var(--pink);
+      color: var(--ink);
+      font-family: var(--ios-display);
+      font-size: 24px;
+      font-weight: 900;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      flex-shrink: 0;
+      letter-spacing: -0.04em;
+    }
+    .z-eyes {
+      position: absolute;
+      top: -5px;
+      right: -3px;
+      display: flex;
+      gap: 2px;
+    }
+    .z-eye {
+      width: 7px;
+      height: 5px;
+      background: var(--yellow);
+      border-radius: 50%;
+      border: 1.5px solid var(--bg);
+    }
+    .brand-title {
+      font-family: var(--ios-display);
+      font-size: 20px;
+      font-weight: 800;
+      letter-spacing: -0.02em;
+      color: var(--cream);
+    }
+    .ios-pill-tag {
+      margin-left: auto;
+      font-size: 12px;
+      font-weight: 800;
+      padding: 5px 12px;
+      border-radius: 999px;
+      background: rgba(255, 255, 255, 0.08);
+      border: 1px solid rgba(255, 255, 255, 0.14);
+      color: var(--cream);
+    }
+
+    .hero-h1 {
+      font-family: var(--ios-display);
+      font-size: clamp(34px, 9.5vw, 44px);
+      font-weight: 900;
+      line-height: 1.03;
+      letter-spacing: -0.035em;
+      color: var(--cream);
+      margin-bottom: 18px;
+    }
+    .hero-p {
+      font-size: 16px;
+      color: #DDD9D0;
+      line-height: 1.55;
+      margin-bottom: 26px;
+    }
+
+    /* Yellow Dropzone */
+    .yellow-dropzone {
+      background: var(--yellow);
+      color: var(--ink);
+      border-radius: 26px;
+      border: 3px dashed #1A1A18;
+      padding: 28px 20px;
+      text-align: center;
+      margin-bottom: 22px;
+      transition: transform 0.25s var(--spring);
+    }
+    .yellow-dropzone.dragover {
+      transform: scale(1.015);
+      background: #F9D756;
+    }
+    .yellow-dropzone h2 {
+      font-family: var(--ios-display);
+      font-size: 28px;
+      font-weight: 900;
+      line-height: 1.08;
+      letter-spacing: -0.03em;
+      margin-bottom: 8px;
+    }
+    .yellow-dropzone .sub {
+      font-size: 14.5px;
+      font-weight: 500;
+      color: rgba(17, 17, 16, 0.82);
+      margin-bottom: 20px;
+    }
+    .btn-col {
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      gap: 12px;
+    }
+    .ios-btn {
+      cursor: pointer;
+      font-family: var(--ios-font);
+      font-size: 16px;
+      font-weight: 700;
+      padding: 14px 26px;
+      border-radius: 999px;
+      border: none;
+      min-width: 230px;
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 8px;
+      transition: transform 0.18s var(--spring);
+    }
+    .ios-btn:active { transform: scale(0.96); }
+    .ios-btn-black { background: #141413; color: #FFFFFF; }
+    .ios-btn-pink {
+      background: var(--pink);
+      color: #111110;
+      border: 2px solid #141413;
+    }
+    .yellow-dropzone .hint {
+      margin-top: 18px;
+      font-size: 13px;
+      color: rgba(17, 17, 16, 0.8);
+      line-height: 1.4;
+    }
+
+    #statusBox {
+      display: none;
+      background: var(--surface);
+      border: 1px solid rgba(255,255,255,0.12);
+      border-radius: 18px;
+      padding: 14px 16px;
+      font-size: 14px;
+      margin-bottom: 20px;
+    }
+
+    .dark-card {
+      background: var(--surface);
+      border-radius: 24px;
+      padding: 24px 20px;
+      margin-bottom: 28px;
+      border: 1px solid rgba(255, 255, 255, 0.06);
+    }
+    .section-h3 {
+      font-family: var(--ios-display);
+      font-size: 24px;
+      font-weight: 900;
+      line-height: 1.12;
+      letter-spacing: -0.025em;
+      color: var(--cream);
+      margin-bottom: 16px;
+    }
+    .steps-ol {
+      list-style: none;
+      counter-reset: st;
+      display: flex;
+      flex-direction: column;
+      gap: 12px;
+    }
+    .steps-ol li {
+      counter-increment: st;
+      display: flex;
+      gap: 10px;
+      font-size: 14.5px;
+      color: #D2CFC6;
+    }
+    .steps-ol li::before {
+      content: counter(st) ".";
+      font-weight: 700;
+      color: var(--cream);
+      min-width: 18px;
+    }
+    .steps-ol strong { color: #FFFFFF; font-weight: 700; }
+    .menu-note {
+      margin-top: 16px;
+      font-size: 12.5px;
+      color: var(--muted);
+    }
+
+    .recap-section { margin-bottom: 32px; }
+    .bullet-list {
+      display: flex;
+      flex-direction: column;
+      gap: 14px;
+    }
+    .bullet-row {
+      display: flex;
+      align-items: flex-start;
+      gap: 12px;
+      font-size: 15.5px;
+      color: #D2CFC6;
+    }
+    .bullet-row strong { color: var(--cream); font-weight: 700; }
+    .sq-dot {
+      width: 13px;
+      height: 13px;
+      border-radius: 4px;
+      margin-top: 4px;
+      flex-shrink: 0;
+    }
+
+    .pink-privacy {
+      background: var(--pink);
+      color: var(--ink);
+      margin: 0 -20px 30px;
+      padding: 32px 22px;
+    }
+    .pink-privacy h3 {
+      font-family: var(--ios-display);
+      font-size: 28px;
+      font-weight: 900;
+      letter-spacing: -0.03em;
+      margin-bottom: 14px;
+      color: var(--ink);
+    }
+    .pink-privacy p {
+      font-size: 15.5px;
+      line-height: 1.5;
+      margin-bottom: 14px;
+      color: #161615;
+      font-weight: 500;
+    }
+    .pink-privacy p:last-child { margin-bottom: 0; }
+
+    .guides-section { margin-bottom: 28px; }
+    .guide-link {
+      background: none;
+      border: none;
+      text-align: left;
+      font-family: inherit;
+      font-size: 15.5px;
+      color: #D2CFC6;
+      cursor: pointer;
+      padding: 2px 0;
+      line-height: 1.45;
+    }
+    .guide-link span.u {
+      color: var(--cream);
+      font-weight: 700;
+      text-decoration: underline;
+      text-underline-offset: 3px;
+    }
+    .legal-footer {
+      border-top: 1px solid rgba(255,255,255,0.12);
+      padding-top: 20px;
+      font-size: 12.5px;
+      color: var(--muted);
+      line-height: 1.5;
+    }
+
+    /* ==================== STORY VIEWER & SPOTIFY WRAPPED ANIMATIONS ==================== */
+    #storyViewer {
+      position: fixed;
+      inset: 0;
+      z-index: 200;
+      background: #000000;
+      display: none;
+      align-items: center;
+      justify-content: center;
+      height: 100dvh;
+      width: 100%;
+    }
+    #storyViewer.active {
+      display: flex;
+      animation: viewerIn 0.28s var(--spring);
+    }
+    @keyframes viewerIn {
+      from { opacity: 0; transform: scale(0.97); }
+      to { opacity: 1; transform: scale(1); }
+    }
+
+    .story-shell {
+      position: relative;
+      width: 100%;
+      max-width: 440px;
+      height: 100dvh;
+      max-height: 100dvh;
+      background: #000;
+      display: flex;
+      flex-direction: column;
+      padding-top: env(safe-area-inset-top);
+      padding-bottom: env(safe-area-inset-bottom);
+      overflow: hidden;
+    }
+    @media (min-width: 500px) {
+      .story-shell {
+        height: 92dvh;
+        max-height: 840px;
+        border-radius: 36px;
+        border: 1px solid rgba(255,255,255,0.16);
+      }
+    }
+
+    .story-top-bar {
+      background: #000;
+      padding: 10px 14px 8px;
+      z-index: 30;
+      flex-shrink: 0;
+    }
+    .prog-row {
+      display: flex;
+      gap: 4px;
+      margin-bottom: 10px;
+    }
+    .prog-seg {
+      flex: 1;
+      height: 3.5px;
+      border-radius: 99px;
+      background: rgba(255, 255, 255, 0.26);
+      overflow: hidden;
+    }
+    .prog-fill {
+      height: 100%;
+      width: 0%;
+      background: #fff;
+      border-radius: 99px;
+    }
+    .prog-seg.done .prog-fill { width: 100%; }
+
+    .ios-story-controls {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 8px;
+    }
+    .ios-pill-btn {
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      padding: 6px 11px;
+      border-radius: 999px;
+      background: rgba(255, 255, 255, 0.14);
+      backdrop-filter: blur(16px);
+      -webkit-backdrop-filter: blur(16px);
+      border: 1px solid rgba(255, 255, 255, 0.16);
+      color: #fff;
+      font-family: var(--ios-font);
+      font-size: 12px;
+      font-weight: 600;
+      cursor: pointer;
+    }
+    .ios-circle-btn {
+      width: 30px;
+      height: 30px;
+      border-radius: 50%;
+      background: rgba(255, 255, 255, 0.14);
+      border: 1px solid rgba(255, 255, 255, 0.16);
+      color: #fff;
+      font-size: 13px;
+      display: grid;
+      place-items: center;
+      cursor: pointer;
+    }
+
+    .slide-stage {
+      position: relative;
+      flex: 1;
+      min-height: 0;
+      display: flex;
+      flex-direction: column;
+      overflow: hidden;
+    }
+    .slide-content {
+      position: relative;
+      flex: 1;
+      min-height: 0;
+      padding: 22px 20px 18px;
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+      overflow: hidden;
+      transition: background 0.35s ease;
+    }
+
+    /* Spotify Wrapped Kinetic Background Stripes */
+    .wrapped-bg-fx {
+      position: absolute;
+      inset: 0;
+      pointer-events: none;
+      overflow: hidden;
+      z-index: 0;
+    }
+    .wrapped-ribbon {
+      position: absolute;
+      width: 140%;
+      height: 54px;
+      left: -20%;
+      border-radius: 999px;
+      opacity: 0.13;
+      background: currentColor;
+      animation: ribbonSlide 4.5s var(--spring) infinite alternate;
+    }
+    .wrapped-ribbon.r1 { top: 18%; transform: rotate(-12deg); }
+    .wrapped-ribbon.r2 { top: 44%; height: 84px; opacity: 0.08; transform: rotate(8deg); animation-delay: -1.5s; }
+    .wrapped-ribbon.r3 { bottom: 16%; height: 40px; transform: rotate(-7deg); animation-delay: -2.8s; }
+
+    @keyframes ribbonSlide {
+      0% { transform: translateX(-8%) rotate(-10deg) scaleX(0.95); }
+      100% { transform: translateX(8%) rotate(-6deg) scaleX(1.06); }
+    }
+
+    .slide-fg {
+      position: relative;
+      z-index: 2;
+      flex: 1;
+      min-height: 0;
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+    }
+
+    .anim-pop { animation: kineticPop 0.65s var(--spring) both; }
+    .anim-rise { animation: kineticRise 0.7s var(--spring) both; }
+    .anim-delay-1 { animation-delay: 0.08s; }
+    .anim-delay-2 { animation-delay: 0.16s; }
+
+    @keyframes kineticPop {
+      0% { opacity: 0; transform: scale(0.84) translateY(22px); }
+      100% { opacity: 1; transform: scale(1) translateY(0); }
+    }
+    @keyframes kineticRise {
+      0% { opacity: 0; transform: translateY(28px); }
+      100% { opacity: 1; transform: translateY(0); }
+    }
+
+    .emoji-float { animation: emojiBeat 2.2s ease-in-out infinite; }
+    @keyframes emojiBeat {
+      0%, 100% { transform: scale(1) rotate(-3deg); }
+      50% { transform: scale(1.1) rotate(5deg); }
+    }
+
+    .story-bottom-bar {
+      background: #000;
+      padding: 10px 14px 12px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 6px;
+      z-index: 30;
+      flex-shrink: 0;
+    }
+    .story-action-btn {
+      background: rgba(255,255,255,0.12);
+      border: 1px solid rgba(255,255,255,0.16);
+      color: #fff;
+      font-family: var(--ios-font);
+      font-size: 12px;
+      font-weight: 700;
+      padding: 7px 12px;
+      border-radius: 999px;
+      cursor: pointer;
+      display: inline-flex;
+      align-items: center;
+      gap: 5px;
+      white-space: nowrap;
+    }
+    .story-action-btn.primary {
+      background: var(--yellow);
+      color: #111110;
+      border-color: var(--yellow);
+    }
+    .story-action-btn:active { transform: scale(0.95); }
+
+    .tap-left, .tap-right {
+      position: absolute;
+      top: 0;
+      bottom: 0;
+      z-index: 15;
+    }
+    .tap-left { left: 0; width: 32%; }
+    .tap-right { right: 0; width: 42%; }
+
+    .kicker { font-size: 15px; font-weight: 700; margin-bottom: 6px; }
+    .headline {
+      font-family: var(--ios-display);
+      font-size: clamp(28px, 8vw, 36px);
+      font-weight: 900;
+      line-height: 1.05;
+      letter-spacing: -0.03em;
+    }
+    .huge-num {
+      font-family: var(--ios-display);
+      font-size: clamp(54px, 16vw, 76px);
+      font-weight: 900;
+      line-height: 0.94;
+      letter-spacing: -0.04em;
+      font-variant-numeric: tabular-nums;
+      margin-bottom: 6px;
+    }
+    .sub-caption { font-size: 15px; font-weight: 600; margin-bottom: 12px; }
+
+    .lb-wrap { width: 100%; }
+    .lb-item {
+      display: flex;
+      align-items: center;
+      gap: 12px;
+      padding: 9px 2px;
+      border-top: 1px solid rgba(0, 0, 0, 0.18);
+      font-size: 15px;
+      font-weight: 600;
+      animation: rowSlide 0.55s var(--spring) both;
+    }
+    .lb-item:nth-child(1) { animation-delay: 0.18s; }
+    .lb-item:nth-child(2) { animation-delay: 0.28s; }
+    .lb-item:nth-child(3) { animation-delay: 0.38s; }
+    .lb-item:nth-child(4) { animation-delay: 0.48s; }
+
+    @keyframes rowSlide {
+      from { opacity: 0; transform: translateX(-18px); }
+      to { opacity: 1; transform: translateX(0); }
+    }
+
+    .lb-item.dark-mode { border-top-color: rgba(255, 255, 255, 0.18); }
+    .lb-item:last-child { border-bottom: 1px solid rgba(0, 0, 0, 0.18); }
+    .lb-item.dark-mode:last-child { border-bottom-color: rgba(255, 255, 255, 0.18); }
+    .lb-num { font-weight: 800; width: 16px; font-variant-numeric: tabular-nums; flex-shrink: 0; }
+    .lb-txt { flex: 1; min-width: 0; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+    .lb-cnt { font-weight: 700; font-variant-numeric: tabular-nums; flex-shrink: 0; }
+
+    .footer-callout {
+      margin-top: 12px;
+      font-size: 14.5px;
+      font-weight: 700;
+      overflow: hidden;
+      text-overflow: ellipsis;
+      white-space: nowrap;
+    }
+
+    .interactive-z { position: relative; z-index: 25; }
+    .ios-select {
+      width: 100%;
+      padding: 11px 14px;
+      border-radius: 14px;
+      font-family: var(--ios-font);
+      font-size: 15px;
+      font-weight: 700;
+      border: 1.5px solid rgba(255,255,255,0.22);
+      background: rgba(255,255,255,0.14);
+      color: #fff;
+      outline: none;
+      margin-bottom: 12px;
+    }
+
+    .tile-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 10px; }
+    .ios-tile {
+      padding: 12px;
+      border-radius: 18px;
+      background: rgba(255, 255, 255, 0.12);
+      border: 1px solid rgba(255, 255, 255, 0.16);
+    }
+    .ios-tile .t-lbl { font-size: 11.5px; font-weight: 700; opacity: 0.78; }
+    .ios-tile .t-val {
+      font-family: var(--ios-display);
+      font-size: 21px;
+      font-weight: 900;
+      margin-top: 3px;
+      font-variant-numeric: tabular-nums;
+    }
+
+    .hour-chart {
+      display: flex;
+      align-items: flex-end;
+      gap: 3px;
+      height: 54px;
+      padding: 8px 0 4px;
+    }
+    .h-bar {
+      flex: 1;
+      border-radius: 3px 3px 0 0;
+      background: rgba(0, 0, 0, 0.22);
+      min-height: 4px;
+      transform-origin: bottom;
+      animation: barGrow 0.8s var(--spring) both;
+    }
+    .h-bar.peak { background: #111110; }
+    @keyframes barGrow {
+      from { transform: scaleY(0); }
+      to { transform: scaleY(1); }
+    }
+
+    .split-bar {
+      height: 10px;
+      border-radius: 99px;
+      background: rgba(255,255,255,0.25);
+      overflow: hidden;
+      display: flex;
+      margin: 8px 0 4px;
+    }
+    .split-fill { height: 100%; background: var(--yellow); }
+
+    /* ==================== iOS BOTTOM SHEET ==================== */
+    .sheet-backdrop {
+      position: fixed;
+      inset: 0;
+      z-index: 300;
+      background: rgba(0, 0, 0, 0.62);
+      backdrop-filter: blur(6px);
+      display: none;
+      align-items: flex-end;
+      justify-content: center;
+    }
+    .sheet-backdrop.open { display: flex; }
+    .ios-sheet {
+      width: 100%;
+      max-width: 480px;
+      max-height: 82dvh;
+      background: #1C1C1E;
+      color: #F5F2EB;
+      border-radius: 26px 26px 0 0;
+      padding: 12px 20px max(24px, env(safe-area-inset-bottom));
+      display: flex;
+      flex-direction: column;
+      animation: sheetUp 0.32s var(--spring);
+      border-top: 1px solid rgba(255,255,255,0.16);
+    }
+    @keyframes sheetUp {
+      from { transform: translateY(100%); }
+      to { transform: translateY(0); }
+    }
+    .sheet-grabber {
+      width: 38px;
+      height: 5px;
+      border-radius: 99px;
+      background: rgba(255,255,255,0.28);
+      margin: 0 auto 14px;
+    }
+    .sheet-head {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      margin-bottom: 14px;
+    }
+    .sheet-head h4 { font-family: var(--ios-display); font-size: 20px; font-weight: 800; }
+    .sheet-close {
+      width: 30px;
+      height: 30px;
+      border-radius: 50%;
+      border: none;
+      background: rgba(255,255,255,0.14);
+      color: #fff;
+      font-size: 14px;
+      cursor: pointer;
+    }
+    .sheet-body {
+      overflow-y: auto;
+      font-size: 14.5px;
+      line-height: 1.55;
+      color: #D2CFC6;
+    }
+    .ios-search {
+      width: 100%;
+      padding: 10px 14px;
+      border-radius: 12px;
+      border: none;
+      background: rgba(255,255,255,0.1);
+      color: #fff;
+      font-family: var(--ios-font);
+      font-size: 15px;
+      margin-bottom: 12px;
+      outline: none;
+    }
+    .deck-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 10px; }
+    .deck-thumb {
+      padding: 14px;
+      border-radius: 18px;
+      text-align: left;
+      border: 2px solid transparent;
+      cursor: pointer;
+      font-family: var(--ios-font);
+    }
+    .deck-thumb.active { border-color: #fff; }
+
+    .vid-progress-track {
+      width: 100%;
+      height: 10px;
+      border-radius: 99px;
+      background: rgba(255,255,255,0.14);
+      overflow: hidden;
+      margin: 14px 0 8px;
+    }
+    .vid-progress-fill {
+      height: 100%;
+      width: 0%;
+      background: var(--yellow);
+      transition: width 0.1s linear;
+    }
+  </style>
+</head>
+<body>
+
+  <!-- LANDING PAGE -->
+  <main class="page-wrap">
+    <header class="brand-header">
+      <div class="ziom-logo">
+        Z
+        <div class="z-eyes">
+          <div class="z-eye"></div>
+          <div class="z-eye"></div>
+        </div>
+      </div>
+      <div class="brand-title">Instagram Wrapped</div>
+      <span class="ios-pill-tag">Ziom</span>
+    </header>
+
+    <h1 class="hero-h1">Instagram Wrapped 2026, made from your own data</h1>
+    <p class="hero-p">
+      Your Instagram year in review, made by a free Instagram Wrapped generator that runs in your browser. Drop in your Instagram data export and get animated Spotify Wrapped-style recap cards &amp; a downloadable video: your top DM friends, friendship report, reels sent, favourite emojis, who texts first and who doesn't follow you back. Free, no login, and your data never leaves your device.
+    </p>
+
+    <section class="yellow-dropzone" id="dropzone">
+      <h2>Choose your export .zip</h2>
+      <p class="sub">Find it in Files (iPhone) or Downloads (Android).</p>
+      <div class="btn-col">
+        <label class="ios-btn ios-btn-black" for="zipInput">Choose zip files</label>
+        <input type="file" id="zipInput" accept=".zip" multiple hidden />
+        <button class="ios-btn ios-btn-pink" id="sampleBtn">Try it with sample data</button>
+      </div>
+      <p class="hint">
+        Needs the JSON export. The HTML export can't be read, so pick JSON when you request it.
+      </p>
+    </section>
+
+    <div id="statusBox"></div>
+
+    <section class="dark-card">
+      <h3 class="section-h3">How to download your Instagram data</h3>
+      <ol class="steps-ol">
+        <li><div>In Instagram, open <strong>Settings</strong>, then <strong>Accounts Center</strong>.</div></li>
+        <li><div>Tap <strong>Your information and permissions</strong>, then <strong>Download your information</strong>.</div></li>
+        <li><div>Pick your Instagram account and choose messages, likes, comments, followers and following, content, saved, searches and ads information (for reels watched).</div></li>
+        <li><div>Choose <strong>Download to device</strong>, date range <strong>All time</strong>, format <strong>JSON</strong> and media quality <strong>Low</strong>.</div></li>
+        <li><div>When Instagram emails you, download the zip and drop it here.</div></li>
+      </ol>
+      <p class="menu-note">
+        Menu names shift between app versions. After reading, your Instagram Wrapped shows the sections found in your export.
+      </p>
+    </section>
+
+    <section class="recap-section">
+      <h3 class="section-h3">What's in your recap</h3>
+      <div class="bullet-list">
+        <div class="bullet-row"><span class="sq-dot" style="background:var(--pink)"></span><div><strong>Top DM friends</strong> and your loudest group chat</div></div>
+        <div class="bullet-row"><span class="sq-dot" style="background:var(--purple)"></span><div><strong>Friendship report</strong> for any friend: who starts, reply speed, longest silence</div></div>
+        <div class="bullet-row"><span class="sq-dot" style="background:var(--yellow)"></span><div><strong>Messages sent</strong>, words typed and voice notes</div></div>
+        <div class="bullet-row"><span class="sq-dot" style="background:var(--orange)"></span><div><strong>Reels you send</strong> and who you send them to</div></div>
+        <div class="bullet-row"><span class="sq-dot" style="background:var(--teal)"></span><div><strong>Who texts first</strong> and how fast you reply</div></div>
+        <div class="bullet-row"><span class="sq-dot" style="background:var(--blue)"></span><div><strong>Peak hour</strong>, busiest day and longest streak</div></div>
+        <div class="bullet-row"><span class="sq-dot" style="background:var(--purple)"></span><div><strong>Top emoji</strong> and go-to reaction</div></div>
+        <div class="bullet-row"><span class="sq-dot" style="background:var(--pink)"></span><div><strong>Likes, story likes and comments</strong> by account</div></div>
+        <div class="bullet-row"><span class="sq-dot" style="background:var(--yellow)"></span><div><strong>Reels watched</strong> and your favourite creators</div></div>
+        <div class="bullet-row"><span class="sq-dot" style="background:var(--orange)"></span><div><strong>New followers</strong> and who doesn't follow you back</div></div>
+        <div class="bullet-row"><span class="sq-dot" style="background:var(--teal)"></span><div><strong>Your Instagram personality</strong>, with a runner-up</div></div>
+        <div class="bullet-row"><span class="sq-dot" style="background:var(--blue)"></span><div><strong>Spotify Wrapped video animation</strong>, dynamic music &amp; downloadable highlight video</div></div>
+      </div>
+    </section>
+
+    <section class="pink-privacy">
+      <h3>Private by design</h3>
+      <p>
+        Most recap apps ask for your Instagram password or upload your data to their servers. Instagram Wrapped does neither. Your export is unzipped and counted inside your own browser, and it is cleared when you load a new export or close the tab.
+      </p>
+      <p>
+        Test it yourself: once this page has loaded, switch on airplane mode. Reading your export and playing your Wrapped keep working.
+      </p>
+    </section>
+
+    <section class="guides-section">
+      <h3 class="section-h3">Guides</h3>
+      <div class="bullet-list">
+        <div class="bullet-row"><span class="sq-dot" style="background:var(--pink)"></span><button class="guide-link" data-guide="generator"><span class="u">Free Instagram Wrapped generator</span>: how to create yours, no login</button></div>
+        <div class="bullet-row"><span class="sq-dot" style="background:var(--yellow)"></span><button class="guide-link" data-guide="review"><span class="u">Instagram year in review 2026</span>: what your yearly recap covers</button></div>
+        <div class="bullet-row"><span class="sq-dot" style="background:var(--teal)"></span><button class="guide-link" data-guide="analyzer"><span class="u">Instagram data analyzer</span>: statistics from your data export</button></div>
+        <div class="bullet-row"><span class="sq-dot" style="background:var(--blue)"></span><button class="guide-link" data-guide="activity"><span class="u">Instagram activity history</span>: how to check it and get totals</button></div>
+        <div class="bullet-row"><span class="sq-dot" style="background:var(--purple)"></span><button class="guide-link" data-guide="followers"><span class="u">Instagram followers analysis</span>: who doesn't follow you back</button></div>
+        <div class="bullet-row"><span class="sq-dot" style="background:var(--orange)"></span><button class="guide-link" data-guide="download"><span class="u">How to download your Instagram data</span>: the 2026 guide</button></div>
+      </div>
+    </section>
+
+    <footer class="legal-footer">
+      Instagram Wrapped is an independent tool. It is not affiliated with, endorsed by or sponsored by Instagram or Meta. Your export is read strictly on your device.
+    </footer>
+  </main>
+
+  <!-- STORY VIEWER -->
+  <div id="storyViewer">
+    <div class="story-shell" id="storyShell">
+      <div class="story-top-bar">
+        <div class="prog-row" id="progRow"></div>
+        <div class="ios-story-controls">
+          <div style="display:flex; gap:6px; align-items:center;">
+            <button class="ios-pill-btn" id="musicBtn">
+              <span class="emoji" id="musicEmoji">🎵</span>
+              <span id="musicTxt">Sound Off</span>
+            </button>
+            <button class="ios-pill-btn" id="playPauseBtn">❚❚ Auto</button>
+          </div>
+          <div style="display:flex; gap:6px; align-items:center;">
+            <button class="ios-circle-btn" id="deckBtn" title="All Cards">⊞</button>
+            <button class="ios-circle-btn" id="fsBtn" title="Fullscreen">⛶</button>
+            <button class="ios-circle-btn" id="closeBtn" title="Close">✕</button>
+          </div>
+        </div>
+      </div>
+
+      <div class="slide-stage">
+        <div class="tap-left" id="tapPrev"></div>
+        <div class="tap-right" id="tapNext"></div>
+        <div class="slide-content" id="slideContent"></div>
+      </div>
+
+      <div class="story-bottom-bar">
+        <button class="story-action-btn" id="prevBtn">← Prev</button>
+        <button class="story-action-btn primary" id="exportVidBtn"><span class="emoji">🎬</span> Export Video</button>
+        <button class="story-action-btn" id="saveCardBtn"><span class="emoji">📸</span> PNG</button>
+        <button class="story-action-btn" id="nextBtn">Next →</button>
+      </div>
+    </div>
+  </div>
+
+  <!-- iOS BOTTOM SHEET -->
+  <div class="sheet-backdrop" id="sheetBackdrop">
+    <div class="ios-sheet">
+      <div class="sheet-grabber"></div>
+      <div class="sheet-head">
+        <h4 id="sheetTitle">Sheet</h4>
+        <button class="sheet-close" id="sheetClose">✕</button>
+      </div>
+      <div class="sheet-body" id="sheetBody"></div>
+    </div>
+  </div>
+
+  <script>
+    // =========================================================================
+    // 1. AUDIO SYNTH ENGINE
+    // =========================================================================
+    class CardAudio {
+      constructor() {
+        this.ctx = null;
+        this.on = false;
+        this.timer = null;
+        this.idx = 0;
+        this.step = 0;
+        this.scales = [
+          [261.63, 329.63, 392.00, 493.88],
+          [293.66, 349.23, 440.00, 523.25],
+          [220.00, 261.63, 329.63, 392.00],
+          [196.00, 246.94, 293.66, 392.00]
+        ];
+      }
+      toggle() {
+        if (!this.ctx) this.ctx = new (window.AudioContext || window.webkitAudioContext)();
+        if (this.ctx.state === "suspended") this.ctx.resume();
+        this.on = !this.on;
+        if (this.on) {
+          this.tick();
+          this.timer = setInterval(() => this.tick(), 400);
+        } else {
+          clearInterval(this.timer);
+        }
+        return this.on;
+      }
+      tick() {
+        if (!this.on || !this.ctx) return;
+        const now = this.ctx.currentTime;
+        const notes = this.scales[this.idx % this.scales.length];
+        const f = notes[this.step % notes.length];
+        this.step++;
+        const osc = this.ctx.createOscillator();
+        const g = this.ctx.createGain();
+        osc.type = "sine";
+        osc.frequency.setValueAtTime(f, now);
+        g.gain.setValueAtTime(0.001, now);
+        g.gain.exponentialRampToValueAtTime(0.06, now + 0.04);
+        g.gain.exponentialRampToValueAtTime(0.0001, now + 0.48);
+        osc.connect(g);
+        g.connect(this.ctx.destination);
+        osc.start(now);
+        osc.stop(now + 0.5);
+      }
+      stop() {
+        this.on = false;
+        clearInterval(this.timer);
+      }
+    }
+    const cardAudio = new CardAudio();
+
+    // =========================================================================
+    // 2. INSTAGRAM JSON PARSER
+    // =========================================================================
+    function decodeIG(str) {
+      if (!str || typeof str !== "string") return "";
+      try { return decodeURIComponent(escape(str)); }
+      catch { return str; }
+    }
+    function extractEmojis(txt) {
+      if (!txt) return [];
+      return txt.match(/\p{Extended_Pictographic}/gu) || [];
+    }
+    function fmtSec(sec) {
+      if (!sec || sec < 60) return `${Math.max(1, Math.round(sec || 15))}s`;
+      if (sec < 3600) return `${Math.round(sec / 60)}m`;
+      return `${(sec / 3600).toFixed(1)}h`;
+    }
+
+    async function parseExportZips(files) {
+      const box = document.getElementById("statusBox");
+      box.style.display = "block";
+      box.innerHTML = `<span class="emoji">⏳</span> Reading your Instagram .zip inside your browser...`;
+
+      const stats = {
+        totalLikes: 0, storyLikes: 0, likedAuthors: {}, totalComments: 0,
+        reelsSent: 0, reelsSentTo: {}, sharedCreators: {},
+        messagesSent: 0, wordsTyped: 0, voiceNotes: 0, dmFriends: {},
+        emojis: {}, reactions: {}, hours: new Array(24).fill(0),
+        daysMap: {}, activeDates: new Set(),
+        reelsWatched: 0, watchedCreators: {},
+        followers: new Set(), following: new Set(), foundParts: []
+      };
+
+      const threads = [];
+      const senderCounts = {};
+      let ownerHint = "";
+
+      for (const file of files) {
+        const zip = await JSZip.loadAsync(file);
+        for (const path of Object.keys(zip.files)) {
+          const entry = zip.files[path];
+          if (entry.dir || !path.endsWith(".json")) continue;
+          try {
+            const data = JSON.parse(await entry.async("string"));
+
+            if (path.includes("personal_information") && data.profile_user) {
+              const nm = data.profile_user[0]?.string_map_data?.Name?.value;
+              if (nm) ownerHint = decodeIG(nm);
+            }
+            if (path.includes("messages/inbox/") && data.messages) {
+              if (!stats.foundParts.includes("DMs")) stats.foundParts.push("DMs");
+              const title = decodeIG(data.title || "Friend");
+              const isGroup = (data.participants?.length || 0) > 2;
+              threads.push({ title, isGroup, messages: data.messages });
+              for (const m of data.messages) {
+                const s = decodeIG(m.sender_name);
+                if (s) senderCounts[s] = (senderCounts[s] || 0) + 1;
+              }
+            }
+            if (path.includes("liked_posts") && data.likes_media_likes) {
+              if (!stats.foundParts.includes("Likes")) stats.foundParts.push("Likes");
+              for (const item of data.likes_media_likes) {
+                const a = decodeIG(item.title || "creator");
+                const c = item.string_list_data?.length || 1;
+                stats.totalLikes += c;
+                stats.likedAuthors[a] = (stats.likedAuthors[a] || 0) + c;
+              }
+            }
+            if (path.includes("story_likes") && data.story_activities_story_likes) {
+              stats.storyLikes += data.story_activities_story_likes.length;
+            }
+            if (path.includes("comments/")) {
+              if (!stats.foundParts.includes("Comments")) stats.foundParts.push("Comments");
+              if (Array.isArray(data)) stats.totalComments += data.length;
+              else if (data.comments_media_comments) stats.totalComments += data.comments_media_comments.length;
+            }
+            if ((path.includes("videos_watched") || path.includes("reels")) && (data.impressions_history_videos_watched || Array.isArray(data))) {
+              if (!stats.foundParts.includes("Reels Watched")) stats.foundParts.push("Reels Watched");
+              const arr = data.impressions_history_videos_watched || data;
+              if (Array.isArray(arr)) {
+                for (const v of arr) {
+                  stats.reelsWatched++;
+                  const a = decodeIG(v.string_map_data?.Author?.value || v.title || "");
+                  if (a) stats.watchedCreators[a] = (stats.watchedCreators[a] || 0) + 1;
+                }
+              }
+            }
+            if (path.includes("followers_") && Array.isArray(data)) {
+              if (!stats.foundParts.includes("Followers")) stats.foundParts.push("Followers");
+              for (const f of data) {
+                const u = decodeIG(f.string_list_data?.[0]?.value);
+                if (u) stats.followers.add(u);
+              }
+            }
+            if (path.includes("following") && data.relationships_following) {
+              if (!stats.foundParts.includes("Following")) stats.foundParts.push("Following");
+              for (const f of data.relationships_following) {
+                const u = decodeIG(f.title || f.string_list_data?.[0]?.value);
+                if (u) stats.following.add(u);
+              }
+            }
+          } catch {}
+        }
+      }
+
+      const ownerName = (ownerHint && senderCounts[ownerHint])
+        ? ownerHint
+        : Object.entries(senderCounts).sort((a, b) => b[1] - a[1])[0]?.[0] || "You";
+
+      let userFirstTotal = 0, convosTotal = 0;
+      const mySpeeds = [];
+
+      for (const t of threads) {
+        const msgs = [...t.messages].sort((a, b) => a.timestamp_ms - b.timestamp_ms);
+        if (!msgs.length) continue;
+        if (!stats.dmFriends[t.title]) {
+          stats.dmFriends[t.title] = {
+            name: t.title, isGroup: t.isGroup, sent: 0, received: 0, reels: 0,
+            convos: 0, userFirst: 0, mySpd: [], theirSpd: [], maxGapDays: 0
+          };
+        }
+        const f = stats.dmFriends[t.title];
+        let prevTs = null, prevSender = null;
+
+        for (const m of msgs) {
+          const sender = decodeIG(m.sender_name);
+          const isMe = sender === ownerName;
+          const ts = m.timestamp_ms;
+          const d = new Date(ts);
+
+          if (prevTs !== null) {
+            const gapSec = (ts - prevTs) / 1000;
+            f.maxGapDays = Math.max(f.maxGapDays, Math.round(gapSec / 86400));
+            if (gapSec > 21600) {
+              f.convos++; convosTotal++;
+              if (isMe) { f.userFirst++; userFirstTotal++; }
+            } else if (prevSender && prevSender !== sender) {
+              if (isMe) { f.mySpd.push(gapSec); mySpeeds.push(gapSec); }
+              else f.theirSpd.push(gapSec);
+            }
+          } else {
+            f.convos++; convosTotal++;
+            if (isMe) { f.userFirst++; userFirstTotal++; }
+          }
+          prevTs = ts; prevSender = sender;
+
+          if (isMe) {
+            stats.messagesSent++; f.sent++;
+            stats.hours[d.getHours()]++;
+            const dk = d.toISOString().slice(0, 10);
+            stats.activeDates.add(dk);
+            stats.daysMap[dk] = (stats.daysMap[dk] || 0) + 1;
+
+            if (m.content) {
+              const txt = decodeIG(m.content);
+              stats.wordsTyped += txt.trim().split(/\s+/).filter(Boolean).length;
+              for (const em of extractEmojis(txt)) stats.emojis[em] = (stats.emojis[em] || 0) + 1;
+            }
+            if (m.audio_files?.length) stats.voiceNotes += m.audio_files.length;
+            if (m.share) {
+              stats.reelsSent++; f.reels++;
+              stats.reelsSentTo[t.title] = (stats.reelsSentTo[t.title] || 0) + 1;
+              const cr = decodeIG(m.share.original_content_owner);
+              if (cr) stats.sharedCreators[cr] = (stats.sharedCreators[cr] || 0) + 1;
+            }
+          } else {
+            f.received++;
+          }
+
+          if (m.reactions) {
+            for (const r of m.reactions) {
+              if (decodeIG(r.actor) === ownerName) {
+                const em = decodeIG(r.reaction);
+                if (em) stats.reactions[em] = (stats.reactions[em] || 0) + 1;
+              }
+            }
+          }
+        }
+      }
+
+      const sortedDates = Array.from(stats.activeDates).sort();
+      let maxStreak = sortedDates.length ? 1 : 0, cur = 1;
+      for (let i = 1; i < sortedDates.length; i++) {
+        if ((new Date(sortedDates[i]) - new Date(sortedDates[i - 1])) / 86400000 === 1) {
+          cur++; maxStreak = Math.max(maxStreak, cur);
+        } else cur = 1;
+      }
+
+      const top = (o, n = 4) => Object.entries(o).sort((a, b) => b[1] - a[1]).slice(0, n);
+      const dmSorted = Object.values(stats.dmFriends).sort((a, b) => (b.sent + b.received) - (a.sent + a.received));
+      const peakIdx = stats.hours.indexOf(Math.max(...stats.hours));
+      const busiest = Object.entries(stats.daysMap).sort((a, b) => b[1] - a[1])[0];
+      const nonFollowers = Array.from(stats.following).filter(u => !stats.followers.has(u));
+      const avgMySpeed = mySpeeds.length ? mySpeeds.reduce((a, b) => a + b, 0) / mySpeeds.length : 0;
+      const loudest = dmSorted.find(d => d.isGroup);
+
+      return {
+        ownerName,
+        foundParts: stats.foundParts,
+        totalLikes: stats.totalLikes,
+        storyLikes: stats.storyLikes,
+        topLikedAuthors: top(stats.likedAuthors, 4),
+        reelsSent: stats.reelsSent,
+        topReelsRecipients: top(stats.reelsSentTo, 3),
+        topSharedCreator: top(stats.sharedCreators, 1)[0]?.[0] || "N/A",
+        messagesSent: stats.messagesSent,
+        wordsTyped: stats.wordsTyped,
+        voiceNotes: stats.voiceNotes,
+        topDmFriends: dmSorted.slice(0, 4).map(d => [d.name, d.sent + d.received]),
+        loudestGroup: loudest ? { name: loudest.name, count: loudest.sent + loudest.received } : null,
+        textsFirstPct: convosTotal ? Math.round((userFirstTotal / convosTotal) * 100) : 50,
+        avgReply: fmtSec(avgMySpeed),
+        hours: stats.hours,
+        peakHourIdx: peakIdx >= 0 ? peakIdx : 23,
+        peakHour: peakIdx >= 0 ? `${peakIdx % 12 || 12}:00 ${peakIdx >= 12 ? "PM" : "AM"}` : "11:00 PM",
+        busiestDay: busiest ? `${busiest[0]} (${busiest[1]})` : "N/A",
+        longestStreak: maxStreak,
+        topEmojis: top(stats.emojis, 4),
+        topReaction: top(stats.reactions, 1)[0]?.[0] || "❤️",
+        reelsWatched: stats.reelsWatched,
+        topWatchedCreators: top(stats.watchedCreators, 4),
+        totalComments: stats.totalComments,
+        followersCount: stats.followers.size,
+        followingCount: stats.following.size,
+        nonFollowers,
+        friendships: dmSorted.filter(d => !d.isGroup).slice(0, 10).map(d => ({
+          name: d.name,
+          total: d.sent + d.received,
+          reels: d.reels,
+          whoStartsPct: d.convos ? Math.round((d.userFirst / d.convos) * 100) : 50,
+          mySpeed: fmtSec(d.mySpd.length ? d.mySpd.reduce((a, b) => a + b, 0) / d.mySpd.length : 120),
+          theirSpeed: fmtSec(d.theirSpd.length ? d.theirSpd.reduce((a, b) => a + b, 0) / d.theirSpd.length : 180),
+          silence: d.maxGapDays
+        }))
+      };
+    }
+
+    // =========================================================================
+    // 3. SAMPLE DATA
+    // =========================================================================
+    function getSampleData() {
+      return {
+        ownerName: "you.2026",
+        foundParts: ["DMs", "Likes", "Reels Watched", "Followers", "Comments"],
+        totalLikes: 15526,
+        storyLikes: 614,
+        topLikedAuthors: [
+          ["eve.collection_", 177],
+          ["grimtekken", 46],
+          ["dinocornel", 36],
+          ["wasted", 36]
+        ],
+        reelsSent: 2413,
+        topReelsRecipients: [
+          ["🦋 *Chaostic* 🦋", 465],
+          ["FOID FEST سنگت 333", 417],
+          ["smel aviv trip", 193]
+        ],
+        topSharedCreator: "cursedchild",
+        messagesSent: 19240,
+        wordsTyped: 148910,
+        voiceNotes: 284,
+        topDmFriends: [
+          ["🦋 *Chaostic* 🦋", 6420],
+          ["FOID FEST سنگت 333", 5890],
+          ["zayn.wav", 3120],
+          ["smel aviv trip", 1840]
+        ],
+        loudestGroup: { name: "FOID FEST سنگت 333", count: 5890 },
+        textsFirstPct: 58,
+        avgReply: "4m",
+        hours: [820, 490, 210, 90, 40, 30, 80, 190, 340, 480, 610, 740, 890, 920, 860, 910, 1020, 1140, 1280, 1390, 1480, 1690, 1840, 2120],
+        peakHourIdx: 23,
+        peakHour: "11:00 PM",
+        busiestDay: "2026-08-14 (412)",
+        longestStreak: 47,
+        topEmojis: [
+          ["😭", 1940],
+          ["💀", 1210],
+          ["🔥", 830],
+          ["❤️", 540]
+        ],
+        topReaction: "💀",
+        reelsWatched: 11420,
+        topWatchedCreators: [
+          ["cursedchild", 312],
+          ["eve.collection_", 198],
+          ["grimtekken", 145],
+          ["dinocornel", 94]
+        ],
+        totalComments: 412,
+        followersCount: 684,
+        followingCount: 742,
+        nonFollowers: ["archive.vibes", "minimal.daily", "retro.cinema", "tokyo.frames", "design.vault", "coffee.club26", "late.night.club", "film.grain99"],
+        friendships: [
+          { name: "🦋 *Chaostic* 🦋", total: 6420, reels: 465, whoStartsPct: 58, mySpeed: "3m", theirSpeed: "6m", silence: 4 },
+          { name: "zayn.wav", total: 3120, reels: 210, whoStartsPct: 44, mySpeed: "9m", theirSpeed: "4m", silence: 11 },
+          { name: "mira.k", total: 1950, reels: 148, whoStartsPct: 71, mySpeed: "2m", theirSpeed: "14m", silence: 19 }
+        ]
+      };
+    }
+
+    function getPersona(d) {
+      if (d.reelsSent >= 1500) {
+        return { emoji: "🪩", title: "The Midnight Reel Dealer", desc: "Sending 2,000+ reels at 11 PM is your primary love language.", runner: "The Loyal Double-Tapper" };
+      }
+      if (d.totalLikes >= 10000) {
+        return { emoji: "❤️", title: "The Loyal Double-Tapper", desc: "Your thumb kept the whole feed alive in 2026.", runner: "The Group Chat Anchor" };
+      }
+      if (d.messagesSent >= 8000) {
+        return { emoji: "⚡", title: "The Group Chat Anchor", desc: "Fast replies, voice notes, and multi-week streaks.", runner: "The Reel Dealer" };
+      }
+      return { emoji: "🕶️", title: "The Quiet Observer", desc: "Rare likes, curated DMs, maximum mystery.", runner: "The Reel Dealer" };
+    }
+
+    // =========================================================================
+    // 4. STORY SLIDES + COUNT-UP ANIMATION + AUTO-PLAY ENGINE
+    // =========================================================================
+    let dataObj = null;
+    let slides = [];
+    let curIdx = 0;
+    let friendIdx = 0;
+    let autoPlay = true;
+    let storyTimer = null;
+    let storyElapsed = 0;
+    const SLIDE_MS = 5500;
+
+    function animateCountUps() {
+      document.querySelectorAll("[data-count]").forEach(el => {
+        const target = Number(el.dataset.count);
+        if (isNaN(target)) return;
+        const duration = 850;
+        const start = performance.now();
+        function step(now) {
+          const p = Math.min(1, (now - start) / duration);
+          const ease = 1 - Math.pow(1 - p, 3);
+          el.textContent = Math.round(target * ease).toLocaleString();
+          if (p < 1) requestAnimationFrame(step);
+          else el.textContent = target.toLocaleString();
+        }
+        requestAnimationFrame(step);
+      });
+    }
+
+    function buildSlides(d) {
+      const p = getPersona(d);
+      const maxH = Math.max(...d.hours, 1);
+
+      return [
+        // 1. INTRO
+        {
+          name: "2026 Intro",
+          bg: "#141413",
+          color: "#F5F2EB",
+          big: "2026",
+          subtext: "Your Instagram Wrapped",
+          render: () => `
+            <div class="anim-pop">
+              <p class="kicker" style="color:var(--yellow);">Instagram Wrapped</p>
+              <h2 class="headline">2026, unwrapped.</h2>
+            </div>
+            <div class="anim-pop anim-delay-1" style="text-align:center; margin:auto 0;">
+              <div class="emoji emoji-float" style="font-size:74px; margin-bottom:14px;">✨</div>
+              <div class="huge-num" style="font-size:48px; color:var(--pink);">${d.ownerName}</div>
+              <p class="sub-caption" style="color:var(--muted); margin-top:8px;">
+                Sections loaded: ${d.foundParts.length ? d.foundParts.join(" • ") : "Your Export"}
+              </p>
+            </div>
+            <div class="footer-callout anim-rise anim-delay-2" style="color:var(--yellow);">Tap right to continue →</div>
+          `
+        },
+
+        // 2. REEL DEALER
+        {
+          name: "Reel dealer",
+          bg: "#F4512C",
+          color: "#111110",
+          big: d.reelsSent.toLocaleString(),
+          subtext: "reels and posts sent in DMs",
+          render: () => `
+            <div class="anim-pop">
+              <p class="kicker">Reel dealer</p>
+              <h2 class="headline">You sent</h2>
+            </div>
+            <div class="anim-rise anim-delay-1" style="margin-top:auto;">
+              <div class="huge-num" data-count="${d.reelsSent}">0</div>
+              <p class="sub-caption">reels and posts in DMs, mostly to:</p>
+              <div class="lb-wrap">
+                ${d.topReelsRecipients.length ? d.topReelsRecipients.map(([n, v], i) => `
+                  <div class="lb-item">
+                    <span class="lb-num">${i + 1}</span>
+                    <span class="lb-txt">${n}</span>
+                    <span class="lb-cnt">${v.toLocaleString()}</span>
+                  </div>
+                `).join("") : `<div class="lb-item"><span class="lb-txt">No shared reels found in DMs</span></div>`}
+              </div>
+              <p class="footer-callout">Creator you shared most: ${d.topSharedCreator}</p>
+            </div>
+          `
+        },
+
+        // 3. DOUBLE TAPS
+        {
+          name: "Double taps",
+          bg: "#FF1E6E",
+          color: "#111110",
+          big: d.totalLikes.toLocaleString(),
+          subtext: "posts liked in 2026",
+          render: () => `
+            <div class="anim-pop" style="display:flex; justify-content:space-between; align-items:flex-start;">
+              <div>
+                <p class="kicker">Double taps</p>
+                <h2 class="headline">You liked</h2>
+              </div>
+              <span class="emoji emoji-float" style="font-size:46px;">❤️</span>
+            </div>
+            <div class="anim-rise anim-delay-1" style="margin-top:auto;">
+              <div class="huge-num" data-count="${d.totalLikes}">0</div>
+              <p class="sub-caption">posts. Generous. Most of them from:</p>
+              <div class="lb-wrap">
+                ${d.topLikedAuthors.length ? d.topLikedAuthors.map(([n, v], i) => `
+                  <div class="lb-item">
+                    <span class="lb-num">${i + 1}</span>
+                    <span class="lb-txt">${n}</span>
+                    <span class="lb-cnt">${v.toLocaleString()}</span>
+                  </div>
+                `).join("") : `<div class="lb-item"><span class="lb-txt">No liked_posts.json found</span></div>`}
+              </div>
+              <p class="footer-callout">Plus ${d.storyLikes.toLocaleString()} story likes <span class="emoji">🔥</span></p>
+            </div>
+          `
+        },
+
+        // 4. TOP DM FRIENDS & MESSAGES
+        {
+          name: "DM Chatterbox",
+          bg: "#F5CE3E",
+          color: "#111110",
+          big: d.messagesSent.toLocaleString(),
+          subtext: "messages sent in DMs",
+          render: () => `
+            <div class="anim-pop">
+              <p class="kicker">DM Chatterbox</p>
+              <h2 class="headline">You typed</h2>
+            </div>
+            <div class="anim-rise anim-delay-1" style="margin-top:auto;">
+              <div class="huge-num" data-count="${d.messagesSent}">0</div>
+              <p class="sub-caption">messages (${d.wordsTyped.toLocaleString()} words • ${d.voiceNotes} voice notes <span class="emoji">🎙️</span>)</p>
+              <div class="lb-wrap">
+                ${d.topDmFriends.map(([n, v], i) => `
+                  <div class="lb-item">
+                    <span class="lb-num">${i + 1}</span>
+                    <span class="lb-txt">${n}</span>
+                    <span class="lb-cnt">${v.toLocaleString()}</span>
+                  </div>
+                `).join("")}
+              </div>
+              ${d.loudestGroup ? `<p class="footer-callout">Loudest GC: ${d.loudestGroup.name}</p>` : ""}
+            </div>
+          `
+        },
+
+        // 5. PEAK HOUR + 24H CLOCK CHART
+        {
+          name: "Peak Hour",
+          bg: "#22C55E",
+          color: "#111110",
+          big: d.peakHour,
+          subtext: "peak DM hour & habits",
+          render: () => `
+            <div class="anim-pop">
+              <p class="kicker">Always online</p>
+              <h2 class="headline">Peak hour</h2>
+            </div>
+            <div class="anim-rise anim-delay-1" style="margin-top:auto;">
+              <div class="huge-num" style="font-size:clamp(46px,13vw,64px);">${d.peakHour}</div>
+              <div class="hour-chart">
+                ${d.hours.map((v, i) => `
+                  <div class="h-bar ${i === d.peakHourIdx ? "peak" : ""}" style="height:${Math.max(8, Math.round((v / maxH) * 100))}%; animation-delay:${i * 22}ms"></div>
+                `).join("")}
+              </div>
+              <div class="lb-wrap">
+                <div class="lb-item"><span class="lb-txt">You text first</span><span class="lb-cnt">${d.textsFirstPct}%</span></div>
+                <div class="lb-item"><span class="lb-txt">Avg reply speed</span><span class="lb-cnt">${d.avgReply}</span></div>
+                <div class="lb-item"><span class="lb-txt">Longest streak</span><span class="lb-cnt">${d.longestStreak} days <span class="emoji">🔥</span></span></div>
+                <div class="lb-item"><span class="lb-txt">Busiest day</span><span class="lb-cnt">${d.busiestDay}</span></div>
+              </div>
+            </div>
+          `
+        },
+
+        // 6. TOP EMOJIS & REACTIONS
+        {
+          name: "Top Emoji",
+          bg: "#8B5CF6",
+          color: "#111110",
+          big: d.topEmojis[0]?.[0] || "😭",
+          subtext: "most used DM emoji",
+          render: () => `
+            <div class="anim-pop">
+              <p class="kicker">Emoji Aura</p>
+              <h2 class="headline">Your top emojis</h2>
+            </div>
+            <div class="anim-rise anim-delay-1" style="margin-top:auto;">
+              <div style="display:flex; align-items:baseline; gap:14px; margin-bottom:8px;">
+                <span class="emoji emoji-float" style="font-size:74px;">${d.topEmojis[0]?.[0] || "😭"}</span>
+                <div>
+                  <div style="font-family:var(--ios-display); font-size:32px; font-weight:900;" data-count="${d.topEmojis[0]?.[1] || 0}">0</div>
+                  <div style="font-size:14px; font-weight:700;">Go-to reaction: <span class="emoji">${d.topReaction}</span></div>
+                </div>
+              </div>
+              <div class="lb-wrap">
+                ${d.topEmojis.map(([em, c], i) => `
+                  <div class="lb-item">
+                    <span class="lb-num">${i + 1}</span>
+                    <span class="lb-txt"><span class="emoji" style="font-size:20px;">${em}</span></span>
+                    <span class="lb-cnt">${c.toLocaleString()}</span>
+                  </div>
+                `).join("")}
+              </div>
+            </div>
+          `
+        },
+
+        // 7. REELS WATCHED & COMMENTS
+        {
+          name: "Reels Watched",
+          bg: "#2563EB",
+          color: "#F5F2EB",
+          big: d.reelsWatched.toLocaleString(),
+          subtext: "reels & videos watched",
+          render: () => `
+            <div class="anim-pop">
+              <p class="kicker">Watch time</p>
+              <h2 class="headline">Reels watched</h2>
+            </div>
+            <div class="anim-rise anim-delay-1" style="margin-top:auto;">
+              <div class="huge-num" data-count="${d.reelsWatched}">0</div>
+              <p class="sub-caption">videos watched • ${d.totalComments.toLocaleString()} comments dropped <span class="emoji">💬</span></p>
+              <div class="lb-wrap">
+                ${d.topWatchedCreators.length ? d.topWatchedCreators.map(([n, v], i) => `
+                  <div class="lb-item dark-mode">
+                    <span class="lb-num">${i + 1}</span>
+                    <span class="lb-txt">@${n}</span>
+                    <span class="lb-cnt">${v}</span>
+                  </div>
+                `).join("") : `<div class="lb-item dark-mode"><span class="lb-txt">Include ads_information in export for watched creators</span></div>`}
+              </div>
+            </div>
+          `
+        },
+
+        // 8. FOLLOWERS
+        {
+          name: "Followers",
+          bg: "#141413",
+          color: "#F5F2EB",
+          big: d.nonFollowers.length.toString(),
+          subtext: "accounts don't follow you back",
+          render: () => `
+            <div class="anim-pop">
+              <p class="kicker" style="color:var(--pink);">Followers analysis</p>
+              <h2 class="headline">Your circle</h2>
+            </div>
+            <div class="anim-rise anim-delay-1 interactive-z" style="margin-top:auto;">
+              <div class="tile-grid" style="margin-bottom:14px;">
+                <div class="ios-tile">
+                  <div class="t-lbl">Followers</div>
+                  <div class="t-val">${d.followersCount.toLocaleString()}</div>
+                </div>
+                <div class="ios-tile">
+                  <div class="t-lbl">Following</div>
+                  <div class="t-val">${d.followingCount.toLocaleString()}</div>
+                </div>
+              </div>
+              <div class="huge-num" style="color:var(--yellow);" data-count="${d.nonFollowers.length}">0</div>
+              <p class="sub-caption">people you follow don't follow you back <span class="emoji">👀</span></p>
+              <button class="ios-btn ios-btn-pink" style="width:100%;" id="openNonFollowersBtn">
+                View &amp; Search Full List (${d.nonFollowers.length})
+              </button>
+            </div>
+          `
+        },
+
+        // 9. FRIENDSHIP REPORT
+        {
+          name: "Friendship Report",
+          bg: "#1E1E1C",
+          color: "#F5F2EB",
+          big: (d.friendships[friendIdx]?.total || 0).toLocaleString(),
+          subtext: `DMs with ${d.friendships[friendIdx]?.name || "Bestie"}`,
+          render: () => {
+            const f = d.friendships[friendIdx] || { name: "Friend", total: 0, reels: 0, whoStartsPct: 50, mySpeed: "3m", theirSpeed: "5m", silence: 2 };
+            return `
+              <div class="anim-pop">
+                <p class="kicker" style="color:var(--yellow);">Friendship report</p>
+                <h2 class="headline">Pick a friend</h2>
+              </div>
+              <div class="anim-rise anim-delay-1 interactive-z" style="margin-top:auto;">
+                <select class="ios-select" id="friendSelect">
+                  ${d.friendships.map((fr, i) => `<option value="${i}" ${i === friendIdx ? "selected" : ""}>${fr.name}</option>`).join("")}
+                </select>
+                <div class="tile-grid" style="margin-bottom:10px;">
+                  <div class="ios-tile"><div class="t-lbl">Total DMs</div><div class="t-val">${f.total.toLocaleString()}</div></div>
+                  <div class="ios-tile"><div class="t-lbl">Reels Sent</div><div class="t-val">${f.reels}</div></div>
+                  <div class="ios-tile"><div class="t-lbl">Your Speed</div><div class="t-val">${f.mySpeed}</div></div>
+                  <div class="ios-tile"><div class="t-lbl">Their Speed</div><div class="t-val">${f.theirSpeed}</div></div>
+                </div>
+                <div class="ios-tile">
+                  <div style="display:flex; justify-content:space-between; font-size:12px; font-weight:700;">
+                    <span>Who starts: You ${f.whoStartsPct}%</span>
+                    <span>Them ${100 - f.whoStartsPct}%</span>
+                  </div>
+                  <div class="split-bar"><div class="split-fill" style="width:${f.whoStartsPct}%"></div></div>
+                  <div class="t-lbl">Longest silence: ${f.silence} days</div>
+                </div>
+              </div>
+            `;
+          }
+        },
+
+        // 10. PERSONALITY + ZIOM CREDIT FINALE
+        {
+          name: "Personality",
+          bg: "#FF1E6E",
+          color: "#111110",
+          big: p.title,
+          subtext: `Runner-up: ${p.runner}`,
+          render: () => `
+            <div class="anim-pop">
+              <p class="kicker">2026 Instagram Personality</p>
+              <div class="emoji emoji-float" style="font-size:62px; margin:8px 0;">${p.emoji}</div>
+              <h2 class="headline" style="font-size:clamp(26px,7.5vw,34px);">${p.title}</h2>
+              <p style="margin-top:8px; font-size:14.5px; font-weight:600;">${p.desc}</p>
+              <p style="margin-top:6px; font-size:13.5px; font-weight:800;">Runner-up: ${p.runner}</p>
+            </div>
+            <div class="anim-rise anim-delay-1" style="margin-top:auto;">
+              <div class="lb-wrap">
+                <div class="lb-item"><span class="lb-txt">Posts liked</span><span class="lb-cnt">${d.totalLikes.toLocaleString()}</span></div>
+                <div class="lb-item"><span class="lb-txt">Reels sent</span><span class="lb-cnt">${d.reelsSent.toLocaleString()}</span></div>
+                <div class="lb-item"><span class="lb-txt">Messages sent</span><span class="lb-cnt">${d.messagesSent.toLocaleString()}</span></div>
+              </div>
+              <p class="footer-callout" style="margin-top:14px; font-size:15px;">Instagram Wrapped 2026 • Ziom made this <span class="emoji">✨</span></p>
+            </div>
+          `
+        }
+      ];
+    }
+
+    function updateProgressUI() {
+      const pct = Math.min(100, (storyElapsed / SLIDE_MS) * 100);
+      document.querySelectorAll(".prog-seg").forEach((seg, i) => {
+        const fill = seg.querySelector(".prog-fill");
+        if (i < curIdx) fill.style.width = "100%";
+        else if (i === curIdx) fill.style.width = `${pct}%`;
+        else fill.style.width = "0%";
+      });
+    }
+
+    function startStoryTimer() {
+      clearInterval(storyTimer);
+      storyElapsed = 0;
+      updateProgressUI();
+      if (!autoPlay) return;
+      storyTimer = setInterval(() => {
+        if (!autoPlay) return;
+        storyElapsed += 50;
+        updateProgressUI();
+        if (storyElapsed >= SLIDE_MS) {
+          if (curIdx < slides.length - 1) next();
+          else {
+            autoPlay = false;
+            document.getElementById("playPauseBtn").textContent = "▶ Auto";
+            clearInterval(storyTimer);
+          }
+        }
+      }, 50);
+    }
+
+    function renderSlide() {
+      const s = slides[curIdx];
+      const el = document.getElementById("slideContent");
+      el.style.background = s.bg;
+      el.style.color = s.color;
+      el.innerHTML = `
+        <div class="wrapped-bg-fx">
+          <div class="wrapped-ribbon r1"></div>
+          <div class="wrapped-ribbon r2"></div>
+          <div class="wrapped-ribbon r3"></div>
+        </div>
+        <div class="slide-fg">${s.render()}</div>
+      `;
+      cardAudio.idx = curIdx;
+
+      document.getElementById("progRow").innerHTML = slides.map(() => `
+        <div class="prog-seg"><div class="prog-fill"></div></div>
+      `).join("");
+
+      animateCountUps();
+      startStoryTimer();
+
+      const fs = document.getElementById("friendSelect");
+      if (fs) {
+        fs.addEventListener("change", (e) => {
+          friendIdx = Number(e.target.value);
+          renderSlide();
+        });
+      }
+      const nf = document.getElementById("openNonFollowersBtn");
+      if (nf) nf.addEventListener("click", openNonFollowersSheet);
+    }
+
+    function next() { curIdx = (curIdx + 1) % slides.length; renderSlide(); }
+    function prev() { if (curIdx > 0) curIdx--; renderSlide(); }
+
+    function launchWrapped(d) {
+      dataObj = d;
+      curIdx = 0;
+      friendIdx = 0;
+      autoPlay = true;
+      document.getElementById("playPauseBtn").textContent = "❚❚ Auto";
+      slides = buildSlides(d);
+      document.getElementById("storyViewer").classList.add("active");
+      renderSlide();
+    }
+
+    // =========================================================================
+    // 5. SPOTIFY WRAPPED-STYLE ANIMATED VIDEO EXPORT (1080x1920 MP4 / WEBM)
+    // =========================================================================
+    async function exportWrappedVideo() {
+      if (!window.MediaRecorder || !HTMLCanvasElement.prototype.captureStream) {
+        alert("Your browser doesn't support in-browser video recording. Use 📸 PNG to save cards!");
+        return;
+      }
+
+      const wasAuto = autoPlay;
+      autoPlay = false;
+      clearInterval(storyTimer);
+
+      openSheet("Rendering Instagram Wrapped Video", `
+        <p>Creating your animated Spotify Wrapped-style 1080×1920 highlight video...</p>
+        <div class="vid-progress-track"><div class="vid-progress-fill" id="vidProgFill"></div></div>
+        <p id="vidProgLabel" style="font-weight:700; color:#fff;">0%</p>
+      `);
+
+      const canvas = document.createElement("canvas");
+      canvas.width = 1080;
+      canvas.height = 1920;
+      const ctx = canvas.getContext("2d");
+
+      const mimeTypes = [
+        "video/mp4;codecs=avc1",
+        "video/mp4",
+        "video/webm;codecs=vp9",
+        "video/webm;codecs=vp8",
+        "video/webm"
+      ];
+      const mime = mimeTypes.find(t => MediaRecorder.isTypeSupported(t)) || "";
+      const stream = canvas.captureStream(30);
+      const recorder = mime ? new MediaRecorder(stream, { mimeType: mime, videoBitsPerSecond: 4500000 }) : new MediaRecorder(stream);
+      const chunks = [];
+      recorder.ondataavailable = (e) => { if (e.data.size > 0) chunks.push(e.data); };
+
+      const d = dataObj;
+      const persona = getPersona(d);
+
+      const scenes = [
+        { bg: "#141413", fg: "#F5F2EB", accent: "#FF1E6E", kicker: "INSTAGRAM WRAPPED", title: "2026 UNWRAPPED", statStr: d.ownerName, sub: "Your year in review", rows: [] },
+        { bg: "#F4512C", fg: "#111110", accent: "#111110", kicker: "REEL DEALER", title: "You sent", statNum: d.reelsSent, sub: "reels and posts in DMs", rows: d.topReelsRecipients },
+        { bg: "#FF1E6E", fg: "#111110", accent: "#111110", kicker: "DOUBLE TAPS", title: "You liked", statNum: d.totalLikes, sub: "posts in 2026", rows: d.topLikedAuthors },
+        { bg: "#F5CE3E", fg: "#111110", accent: "#111110", kicker: "DM CHATTERBOX", title: "You typed", statNum: d.messagesSent, sub: `${d.wordsTyped.toLocaleString()} words • Peak ${d.peakHour}`, rows: d.topDmFriends.slice(0, 3) },
+        { bg: "#141413", fg: "#F5F2EB", accent: "#F5CE3E", kicker: "YOUR 2026 PERSONALITY", title: persona.title, statStr: persona.emoji, sub: "Ziom made this ✨", rows: [] }
+      ];
+
+      const SCENE_MS = 2600;
+      const TOTAL_MS = scenes.length * SCENE_MS;
+      const startTime = performance.now();
+
+      recorder.start();
+
+      function drawFrame(now) {
+        const elapsed = now - startTime;
+        const pct = Math.min(1, elapsed / TOTAL_MS);
+        const fillEl = document.getElementById("vidProgFill");
+        const lblEl = document.getElementById("vidProgLabel");
+        if (fillEl) fillEl.style.width = `${Math.round(pct * 100)}%`;
+        if (lblEl) lblEl.textContent = `${Math.round(pct * 100)}%`;
+
+        const sIdx = Math.min(scenes.length - 1, Math.floor(elapsed / SCENE_MS));
+        const localT = Math.min(1, (elapsed - sIdx * SCENE_MS) / SCENE_MS);
+        const ease = 1 - Math.pow(1 - Math.min(1, localT * 1.4), 3);
+        const sc = scenes[sIdx];
+
+        ctx.fillStyle = sc.bg;
+        ctx.fillRect(0, 0, 1080, 1920);
+
+        ctx.save();
+        ctx.globalAlpha = 0.11;
+        ctx.fillStyle = sc.fg;
+        ctx.translate(540, 960);
+        ctx.rotate(-0.2 + localT * 0.08);
+        ctx.fillRect(-900, -480 + localT * 140, 1800, 120);
+        ctx.fillRect(-900, 180 - localT * 120, 1800, 170);
+        ctx.restore();
+
+        ctx.fillStyle = sc.accent;
+        ctx.font = "800 38px sans-serif";
+        ctx.fillText(sc.kicker, 88, 250 - (1 - ease) * 40);
+
+        ctx.fillStyle = sc.fg;
+        ctx.font = "900 84px sans-serif";
+        ctx.fillText(sc.title, 88, 355 - (1 - ease) * 40);
+
+        const statText = sc.statNum !== undefined
+          ? Math.round(sc.statNum * ease).toLocaleString()
+          : sc.statStr;
+        ctx.font = sc.statStr && sc.statStr.length > 10 ? "900 100px sans-serif" : "900 175px sans-serif";
+        ctx.fillText(statText, 88, 760 + (1 - ease) * 60);
+
+        ctx.font = "700 44px sans-serif";
+        ctx.fillText(sc.sub, 88, 855 + (1 - ease) * 60);
+
+        let y = 1020;
+        sc.rows.forEach(([name, val], i) => {
+          const rowEase = 1 - Math.pow(1 - Math.min(1, Math.max(0, (localT - i * 0.12) * 2.2)), 3);
+          ctx.save();
+          ctx.globalAlpha = rowEase;
+          const xOff = (1 - rowEase) * -80;
+
+          ctx.strokeStyle = sc.fg;
+          ctx.lineWidth = 2;
+          ctx.beginPath();
+          ctx.moveTo(88, y - 56);
+          ctx.lineTo(992, y - 56);
+          ctx.stroke();
+
+          ctx.fillStyle = sc.fg;
+          ctx.font = "800 40px sans-serif";
+          ctx.fillText(`${i + 1}`, 92 + xOff, y);
+          ctx.fillText(String(name).slice(0, 22), 160 + xOff, y);
+          ctx.textAlign = "right";
+          ctx.fillText(val.toLocaleString(), 988 + xOff, y);
+          ctx.textAlign = "left";
+          ctx.restore();
+          y += 115;
+        });
+
+        ctx.fillStyle = sc.fg;
+        ctx.globalAlpha = 0.78;
+        ctx.font = "700 34px sans-serif";
+        ctx.fillText("Instagram Wrapped 2026 • Ziom made this", 88, 1810);
+        ctx.globalAlpha = 1;
+
+        if (elapsed < TOTAL_MS) {
+          requestAnimationFrame(drawFrame);
+        } else {
+          recorder.stop();
+        }
+      }
+
+      recorder.onstop = () => {
+        const isMp4 = mime.includes("mp4");
+        const blob = new Blob(chunks, { type: mime || "video/webm" });
+        const url = URL.createObjectURL(blob);
+        const a = document.createElement("a");
+        a.href = url;
+        a.download = `instagram-wrapped-2026-ziom.${isMp4 ? "mp4" : "webm"}`;
+        a.click();
+        closeSheet();
+        if (wasAuto) { autoPlay = true; startStoryTimer(); }
+      };
+
+      requestAnimationFrame(drawFrame);
+    }
+
+    // =========================================================================
+    // 6. SAVE CURRENT CARD PNG
+    // =========================================================================
+    function saveCurrentCardPNG() {
+      const s = slides[curIdx];
+      const canvas = document.createElement("canvas");
+      canvas.width = 1080;
+      canvas.height = 1920;
+      const ctx = canvas.getContext("2d");
+
+      ctx.fillStyle = s.bg;
+      ctx.fillRect(0, 0, 1080, 1920);
+
+      ctx.fillStyle = s.color;
+      ctx.font = "700 42px sans-serif";
+      ctx.fillText(s.name, 90, 220);
+
+      ctx.font = String(s.big).length > 14 ? "900 84px sans-serif" : "900 130px sans-serif";
+      ctx.fillText(String(s.big), 90, 920);
+
+      ctx.font = "600 46px sans-serif";
+      ctx.fillText(s.subtext, 90, 1010);
+
+      ctx.font = "700 34px sans-serif";
+      ctx.globalAlpha = 0.78;
+      ctx.fillText(`Instagram Wrapped 2026 • ${dataObj.ownerName} • Ziom made this`, 90, 1790);
+
+      const a = document.createElement("a");
+      a.download = `instagram-wrapped-${s.name.toLowerCase().replace(/\s+/g, "-")}.png`;
+      a.href = canvas.toDataURL("image/png");
+      a.click();
+    }
+
+    // =========================================================================
+    // 7. iOS BOTTOM SHEETS
+    // =========================================================================
+    const sheet = document.getElementById("sheetBackdrop");
+    function openSheet(title, html) {
+      document.getElementById("sheetTitle").textContent = title;
+      document.getElementById("sheetBody").innerHTML = html;
+      sheet.classList.add("open");
+    }
+    function closeSheet() { sheet.classList.remove("open"); }
+    document.getElementById("sheetClose").addEventListener("click", closeSheet);
+    sheet.addEventListener("click", (e) => { if (e.target === sheet) closeSheet(); });
+
+    function openNonFollowersSheet() {
+      const list = dataObj.nonFollowers;
+      openSheet(`Not Following Back (${list.length})`, `
+        <input type="search" class="ios-search" id="nfSearch" placeholder="Search username..." />
+        <div id="nfResults"></div>
+      `);
+      const renderNF = (q = "") => {
+        const filtered = list.filter(u => u.toLowerCase().includes(q.toLowerCase()));
+        document.getElementById("nfResults").innerHTML = filtered.length
+          ? filtered.map(u => `<div style="padding:11px 4px; border-bottom:1px solid rgba(255,255,255,0.1); font-weight:600; color:#fff;">@${u}</div>`).join("")
+          : `<p style="padding:14px 0;">No matches found.</p>`;
+      };
+      renderNF();
+      document.getElementById("nfSearch").addEventListener("input", (e) => renderNF(e.target.value));
+    }
+
+    document.getElementById("deckBtn").addEventListener("click", () => {
+      openSheet("Jump to Card", `
+        <div class="deck-grid">
+          ${slides.map((s, i) => `
+            <button class="deck-thumb ${i === curIdx ? "active" : ""}" style="background:${s.bg}; color:${s.color};" onclick="curIdx=${i}; renderSlide(); closeSheet();">
+              <div style="font-size:11px; font-weight:700; opacity:0.8;">Card ${i + 1}</div>
+              <div style="font-size:16px; font-weight:900; margin-top:4px;">${s.name}</div>
+            </button>
+          `).join("")}
+        </div>
+      `);
+    });
+
+    const guideContent = {
+      generator: ["Free Instagram Wrapped Generator", "Drop your official Instagram JSON export .zip into the yellow box. Everything runs locally in JavaScript—no login, no password, no server upload."],
+      review: ["Instagram Year in Review 2026", "Covers your DMs, top friends, group chats, reels sent, posts liked, story likes, comments, peak active hour, emojis, and followers ratio."],
+      analyzer: ["Instagram Data Analyzer", "Reads message_1.json threads, liked_posts.json, videos_watched.json, and followers_1.json / following.json automatically."],
+      activity: ["Instagram Activity History", "Your timestamps are parsed locally to find your busiest single day, longest consecutive DM streak, and hourly rhythm."],
+      followers: ["Followers Analysis", "Compares following.json against followers_1.json to show exact accounts that don't follow you back."],
+      download: ["How to Download IG Data (2026)", "Open Instagram → Settings → Accounts Center → Your information and permissions → Download your information → JSON format → All time."]
+    };
+    document.querySelectorAll(".guide-link").forEach(btn => {
+      btn.addEventListener("click", () => {
+        const [t, body] = guideContent[btn.dataset.guide];
+        openSheet(t, `<p>${body}</p>`);
+      });
+    });
+
+    // =========================================================================
+    // 8. EVENTS
+    // =========================================================================
+    const zipInput = document.getElementById("zipInput");
+    const dropzone = document.getElementById("dropzone");
+
+    async function processFiles(files) {
+      if (!files.length) return;
+      try {
+        const res = await parseExportZips(files);
+        document.getElementById("statusBox").innerHTML = `<span class="emoji">✅</span> Ready! Opening Instagram Wrapped...`;
+        setTimeout(() => launchWrapped(res), 350);
+      } catch {
+        document.getElementById("statusBox").innerHTML = `<span class="emoji">⚠️</span> Could not read zip. Please select <strong>JSON</strong> format when exporting from Instagram.`;
+      }
+    }
+
+    zipInput.addEventListener("change", (e) => processFiles(e.target.files));
+    dropzone.addEventListener("dragover", (e) => { e.preventDefault(); dropzone.classList.add("dragover"); });
+    dropzone.addEventListener("dragleave", () => dropzone.classList.remove("dragover"));
+    dropzone.addEventListener("drop", (e) => {
+      e.preventDefault();
+      dropzone.classList.remove("dragover");
+      processFiles(e.dataTransfer.files);
+    });
+
+    document.getElementById("sampleBtn").addEventListener("click", () => launchWrapped(getSampleData()));
+    document.getElementById("tapNext").addEventListener("click", next);
+    document.getElementById("tapPrev").addEventListener("click", prev);
+    document.getElementById("nextBtn").addEventListener("click", next);
+    document.getElementById("prevBtn").addEventListener("click", prev);
+    document.getElementById("saveCardBtn").addEventListener("click", saveCurrentCardPNG);
+    document.getElementById("exportVidBtn").addEventListener("click", exportWrappedVideo);
+
+    document.getElementById("playPauseBtn").addEventListener("click", () => {
+      autoPlay = !autoPlay;
+      document.getElementById("playPauseBtn").textContent = autoPlay ? "❚❚ Auto" : "▶ Auto";
+      if (autoPlay) startStoryTimer();
+      else clearInterval(storyTimer);
+    });
+
+    document.getElementById("closeBtn").addEventListener("click", () => {
+      document.getElementById("storyViewer").classList.remove("active");
+      clearInterval(storyTimer);
+      cardAudio.stop();
+      document.getElementById("musicTxt").textContent = "Sound Off";
+    });
+
+    document.getElementById("musicBtn").addEventListener("click", () => {
+      const playing = cardAudio.toggle();
+      document.getElementById("musicTxt").textContent = playing ? "Sound On" : "Sound Off";
+      document.getElementById("musicEmoji").textContent = playing ? "🔊" : "🎵";
+    });
+
+    document.getElementById("fsBtn").addEventListener("click", () => {
+      const el = document.getElementById("storyViewer");
+      if (!document.fullscreenElement) el.requestFullscreen?.();
+      else document.exitFullscreen?.();
+    });
+
+    document.addEventListener("keydown", (e) => {
+      if (!document.getElementById("storyViewer").classList.contains("active")) return;
+      if (e.key === "ArrowRight") next();
+      if (e.key === "ArrowLeft") prev();
+      if (e.key === "Escape") document.getElementById("closeBtn").click();
+    });
+
+    let sx = 0;
+    document.getElementById("storyShell").addEventListener("touchstart", (e) => {
+      sx = e.changedTouches[0].screenX;
+    }, { passive: true });
+    document.getElementById("storyShell").addEventListener("touchend", (e) => {
+      const dx = e.changedTouches[0].screenX - sx;
+      if (Math.abs(dx) > 50) dx < 0 ? next() : prev();
+    }, { passive: true });
+  </script>
+</body>
+</html>
